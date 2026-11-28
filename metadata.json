@@ -1,0 +1,6 @@
+{
+  "name": "NairaLedger",
+  "description": "Personal finance guides, treasury bill breakdowns, USD savings strategies, and tax compliance for Nigerians.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,4 @@
+# NairaLedger ads.txt
+# Replace pub-0000000000000000 with your approved Google AdSense Publisher ID
+# Format: <Ad System Domain>, <Publisher Account ID>, <Account Relationship>, <Certification Authority ID>
+google.com, pub-0000000000000000, DIRECT, f08c47fec0942fa0
